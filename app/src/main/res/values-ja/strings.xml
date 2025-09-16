@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Navigation3問題</string>
+    <string name="back_button">戻る</string>
+    <string name="cancel">キャンセル</string>
+    <string name="ok">OK</string>
+
+</resources>
